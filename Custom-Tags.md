@@ -51,3 +51,17 @@ When used as an enclosing reference (`<include>...</include>`) it is expected th
 </body>
 </html>
 ```
+
+## Page and Screen Tags
+The `<page>` and `<screen>` tags are used to generate a single-page application to automatically inject and remove content on-the-fly as pages are activated.
+
+Generally speaking, this should be modeled in every page like this:
+```html
+<page>
+  <screen>
+    ... page-specific content here ...
+  </screen>
+</page>
+```
+
+The `<page>` tag will always contain the currently activated screen and the `<screen>` tag will be added or removed from the page on-demand based on which page is currently activated. As a general rule, this should be defined in your global partial page template with `<screen>` containing nothing but `<content/>` and your page itself simply including that global partial page.
