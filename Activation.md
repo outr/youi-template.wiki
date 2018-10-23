@@ -33,14 +33,82 @@ Adds a class to the selector's class list.
 #myInput.addClass("active")
 ```
 
-* Remove Class
-* Replace Content
-* Replace Attribute
-* Alert
-* Call
-* Test
-* Link
-* On Click
-* On Checked
-* On Unchecked
-* Comment
+## Remove Class
+Removes a class from the selector's class list.
+
+**Example:**
+```javascript
+#myInput.removeClass("active")
+```
+
+## Replace Content
+Replaces the `innerHTML` value for the selector.
+
+**Example:**
+```javascript
+#myDiv.replaceContent("New content!")
+```
+
+## Replace Attribute
+Replaces an attribute value on the selector by the supplied attribute name.
+
+**Example:**
+```javascript
+#myInput.replaceAttribute("value", "New Value")
+```
+
+## Alert
+Fires a JavaScript alert notification. Useful mostly for testing.
+
+**Example:**
+```javascript
+alert("Hello, World!")
+```
+
+## Call
+Calls an arbitrary block of JavaScript.
+
+**Example:**
+```javascript
+call(document.body.innerHTML += 'Arbitrary content!')
+```
+
+## Test
+Defines the wrapped instruction to only be applied when testing/development. This is useful for things like a login button that would normally submit the login form, but for the purposes of testing, you want it to take you to the logged in page.
+
+**Example:**
+```javascript
+test(#loginSubmit.onClick(link("/dashboard")))
+```
+
+## Link
+Links to another page via SPA functionality (History.push).
+
+**Example:**
+```javascript
+#myLink.onClick(link("/next-page"))
+```
+
+## On Click
+Adds an event listener to invoke the enclosed instruction when the selector is clicked.
+
+**Example:**
+```javascript
+#myLink.onClick(alert("This should take you to the dashboard, but it doesn't yet."))
+```
+
+## On Checked
+Adds an event listener to invoke the enclosed instruction when the selector is "checked". Of course, this is only applicable to an HTML input field.
+
+**Example:**
+```javascript
+#myCheckbox.onChecked(#myContent.addClass("show"))
+```
+
+## On Unchecked
+Adds an event listener to invoke the enclosed instruction when the selector is "unchecked". Of course, this is only applicable to an HTML input field.
+
+**Example:**
+```javascript
+#myCheckbox.onUnchecked(#myContent.addClass("hide"))
+```
