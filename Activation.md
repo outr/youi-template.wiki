@@ -2,6 +2,19 @@
 
 While Activation is a part of YouI directly, it is highly leveraged in youi-template to provide screen activation functionality.
 
+Activation is represented by one or more `<activation>` tags in the HTML that are processed as part of rendering the page.
+
+Example:
+```html
+<html>
+<body>
+<activation>
+#myButton.onClick(link("/next-page"))
+</activation>
+</body>
+</html>
+```
+
 ## Selectors
 
 Most of the instructions utilize selectors to determine what DOM elements to be applied to. A selector is any valid CSS selector (https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors).
