@@ -1,8 +1,8 @@
-# Activation
+# Activate
 
-While Activation is a part of YouI directly, it is highly leveraged in youi-template to provide screen activation functionality.
+While Activate is a part of YouI directly, it is highly leveraged in youi-template to provide screen activate functionality.
 
-Activation is represented by one or more `<activation>` tags in the HTML that are processed as part of rendering the page.
+Activate is represented by one or more `<activate>` tags in the HTML that are processed as part of rendering the page.
 
 Example:
 ```html
