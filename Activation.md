@@ -8,9 +8,9 @@ Example:
 ```html
 <html>
 <body>
-<activation>
+<activate>
 #myButton.onClick(link("/next-page"))
-</activation>
+</activate>
 </body>
 </html>
 ```
