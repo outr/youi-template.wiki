@@ -20,7 +20,7 @@ Example:
 Most of the instructions utilize selectors to determine what DOM elements to be applied to. A selector is any valid CSS selector (https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors).
 
 ## Conditionals
-Provides a mechanism to evaluate a condition, and execute an instruction. You can include true and false (`condition ? ifTrue : ifFlase`) results, just true (`condition ? ifTrue`), or just false (`condition : ifFalse`)
+Provides a mechanism to evaluate a condition, and execute an instruction. You can include true and false (`condition ? ifTrue : ifFalse`) results, just true (`condition ? ifTrue`), or just false (`condition : ifFalse`)
 
 **Available Conditionals:**
 * hasClass: Invoked on a selector (`selector.hasClass("class-name")`)
